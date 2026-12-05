@@ -25,3 +25,7 @@ Preserve independent inventory, original TRX and provenance. A trace link or
 green test is not exhaustive functional coverage or an organizational GUIDO level.
 Cross-repo proposals cite exact commits, ADR/contract, companion PRs, acceptance
 receipts and owner approval. Never self-authorize repair, merge or deployment.
+
+## INV-SDD-001 · Required change workflow
+
+For every improvement or correction follow [Spec Kit and Harness Engineering](docs/sdd-change-policy.md) before editing implementation. Load affected Spectra rules and local checks only. Use /harness or /harnes where supported. Preserve stricter instructions and human approvals.
